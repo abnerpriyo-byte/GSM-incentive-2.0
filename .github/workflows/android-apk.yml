@@ -50,7 +50,7 @@ jobs:
         run: npm run build
 
       - name: Generate Android project
-        run: npx cap add android
+        run: npm exec --yes --package=@capacitor/cli@7 -- cap add android
 
       - name: Sync Capacitor
         run: npx cap sync android
